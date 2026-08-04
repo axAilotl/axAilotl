@@ -1,9 +1,13 @@
-We build agentic systems that are meant to run for years, not sessions.
+<img width="1931" height="1931" alt="image" src="https://github.com/user-attachments/assets/e611166d-8700-4300-9604-4e86e56a9a61" />
 
-Founder of **CGIC AI Labs** — an independent lab working on agent infrastructure, human-AI interaction, and locally-hosted AI.
-~1M LOC across the platform, shipped solo.
+プレゼント・デイ
+プレゼント・タイム ▐
 
-## What I work on
+---
+
+Working on agent infrastructure, human-AI interaction, and locally-hosted AI. We build agentic systems that are meant to run for years, not sessions.
+
+## What we work on
 
 - **Agent runtimes** — split-process, security-first architecture: privileged gateway, zero-escalation agent processes, fail-closed tool governance
 - **Agent memory** — tiered continuity architecture with a cognitive-security layer against prompt injection and slow memory poisoning
