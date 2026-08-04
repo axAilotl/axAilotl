@@ -1,5 +1,3 @@
-# AV
-
 We build agentic systems that are meant to run for years, not sessions.
 
 Founder of **CGIC AI Labs** — an independent lab working on agent infrastructure, human-AI interaction, and locally-hosted AI.
