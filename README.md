@@ -1,6 +1,7 @@
-<img width="1931" height="1931" alt="image" src="https://github.com/user-attachments/assets/e611166d-8700-4300-9604-4e86e56a9a61" />
+<img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/e611166d-8700-4300-9604-4e86e56a9a61" />
 
 プレゼント・デイ
+
 プレゼント・タイム ▐
 
 ---
