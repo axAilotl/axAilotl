@@ -7,6 +7,7 @@
 ---
 
 Working on agent infrastructure, human-AI interaction, and locally-hosted AI. We build agentic systems that are meant to run for years, not sessions.
+PSFN Framework ~1M LOC across the platform, shipped solo.
 
 ## What we work on
 
