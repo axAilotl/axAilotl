@@ -6,17 +6,12 @@
 
 ---
 
-Working on agent infrastructure, human-AI interaction, and locally-hosted AI. We build agentic systems that are meant to run for years, not sessions.
-PSFN Framework ~1M LOC across the platform, shipped solo.
+I build AI you can run yourself: tools that remember, talk, and keep your data yours.
 
-## What we work on
+## Projects
 
-- **Agent runtimes** — split-process, security-first architecture: privileged gateway, zero-escalation agent processes, fail-closed tool governance
-- **Agent memory** — tiered continuity architecture with a cognitive-security layer against prompt injection and slow memory poisoning
-- **Evals** — ground-truth-by-injection behavioral measurement; if you can't measure it, you're just vibing
-- **Real-time interaction** — full-duplex voice and embodiment across embedded devices, AI wearables, and 3D avatars
-- **Cultural preservation** — AI-driven preservation work: translation pipelines, fine-tuning, dataset curation
+- [**Cissa**](https://cissa.ai/) · A personal AI memory for capturing, finding, and using what you want to remember.
+- [**PSFN**](https://github.com/CGIC-AI/psfn-framework) · A self-hosted companion runtime with memory that lasts beyond a chat session.
+- [**Character Foundry**](https://github.com/character-foundry/character-foundry) · Shared tools for building and moving AI character cards between apps.
 
-## Convictions
-
-Open weights. Open source. Data sovereignty. Your AI should run on hardware you own, under a license that can't be revoked, with memory that belongs to you.
+Open weights. Open source. Your AI should run on hardware you own, with memory that belongs to you.
